@@ -1,0 +1,207 @@
+{
+  "info": {
+    "_postman_id": "8f3ecda1-7a23-4c2c-9aea-9db7cb413d59",
+    "name": "Empleados",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "17400544",
+    "_collection_link": "https://go.postman.co/collection/17400544-8f3ecda1-7a23-4c2c-9aea-9db7cb413d59?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "CreateEmpleado",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"CEDULA\": \"1400219549\",\r\n  \"IDPROVINCIA\": 22,\r\n  \"NOMBRE\": \"Cheng\",\r\n  \"APELLIDO\": \"Wang\",\r\n  \"EMAIL\": \"cheng@test.com\",\r\n  \"OBSERVACIONES\": null,\r\n  \"IMAGEN\": null,\r\n\r\n  \"CODIGO\": \"022\",\r\n  \"IDPROVINCIAEMPLEADO\": 20,\r\n  \"FECHA_INGRESO\": \"2026-02-20\",\r\n  \"CARGO\": \"Desarrollador Frontend Señior\",\r\n  \"DEPARTAMENTO\": \"Desarrollo\",\r\n  \"SUELDO\": 1200,\r\n  \"JORNADA\": \"Tiempo Completo\",\r\n  \"ESTADO\": \"Vigente\",\r\n  \"OBSERVACIONESEMPLEADO\": null\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8081/api/empleados",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "api",
+            "empleados"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GetFirsttwenty",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"CEDULA\": \"1723456789\",\r\n  \"IDPROVINCIA\": 1,\r\n  \"NOMBRE\": \"James\",\r\n  \"APELLIDO\": \"Sunderland\",\r\n  \"EMAIL\": \"james@test.com\",\r\n  \"OBSERVACIONES\": \"\",\r\n\r\n  \"CODIGO\": \"001\",\r\n  \"IDPROVINCIAEMPLEADO\": 1,\r\n  \"FECHA_INGRESO\": \"2024-01-10\",\r\n  \"CARGO\": \"Desarrollador\",\r\n  \"DEPARTAMENTO\": \"TI\",\r\n  \"SUELDO\": 1200,\r\n  \"JORNADA\": \"Tiempo Completo\",\r\n  \"ESTADO\": \"Vigente\",\r\n  \"OBSERVACIONESEMPLEADO\": \"\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8081/api/empleados",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "api",
+            "empleados"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GetIdEmpleado",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"CEDULA\": \"1723456789\",\r\n  \"IDPROVINCIA\": 1,\r\n  \"NOMBRE\": \"James\",\r\n  \"APELLIDO\": \"Sunderland\",\r\n  \"EMAIL\": \"james@test.com\",\r\n  \"OBSERVACIONES\": \"\",\r\n\r\n  \"CODIGO\": \"001\",\r\n  \"IDPROVINCIAEMPLEADO\": 1,\r\n  \"FECHA_INGRESO\": \"2024-01-10\",\r\n  \"CARGO\": \"Desarrollador\",\r\n  \"DEPARTAMENTO\": \"TI\",\r\n  \"SUELDO\": 1200,\r\n  \"JORNADA\": \"Tiempo Completo\",\r\n  \"ESTADO\": \"Vigente\",\r\n  \"OBSERVACIONESEMPLEADO\": \"\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8081/api/empleados?search=021",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "api",
+            "empleados"
+          ],
+          "query": [
+            {
+              "key": "search",
+              "value": "021"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GetReporte",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"CEDULA\": \"1723456789\",\r\n  \"IDPROVINCIA\": 1,\r\n  \"NOMBRE\": \"James\",\r\n  \"APELLIDO\": \"Sunderland\",\r\n  \"EMAIL\": \"james@test.com\",\r\n  \"OBSERVACIONES\": \"\",\r\n\r\n  \"CODIGO\": \"001\",\r\n  \"IDPROVINCIAEMPLEADO\": 1,\r\n  \"FECHA_INGRESO\": \"2024-01-10\",\r\n  \"CARGO\": \"Desarrollador\",\r\n  \"DEPARTAMENTO\": \"TI\",\r\n  \"SUELDO\": 1200,\r\n  \"JORNADA\": \"Tiempo Completo\",\r\n  \"ESTADO\": \"Vigente\",\r\n  \"OBSERVACIONESEMPLEADO\": \"\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "GET http://localhost:8081/api/empleados/reporte",
+          "protocol": "GET http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "api",
+            "empleados",
+            "reporte"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ActualizarEmpleado",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"IDPROVINCIA\": 22,\r\n  \"NOMBRE\": \"Juan\",\r\n  \"APELLIDO\": \"Perez\",\r\n  \"EMAIL\": \"juan@test.com\",\r\n  \"OBSERVACIONES\": null,\r\n\r\n  \r\n  \"IDPROVINCIAEMPLEADO\": 20,\r\n  \"FECHA_INGRESO\": \"2024-02-10\",\r\n  \"CARGO\": \"Desarrollador Frontend Señior\",\r\n  \"DEPARTAMENTO\": \"Desarrollo\",\r\n  \"SUELDO\": 1200,\r\n  \"JORNADA\": \"Tiempo Completo\",\r\n  \"ESTADO\": \"RETIRADO\",\r\n  \"OBSERVACIONESEMPLEADO\": null\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8081/api/empleados/001",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "api",
+            "empleados",
+            "001"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GetShow",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"CEDULA\": \"1723456789\",\r\n  \"IDPROVINCIA\": 1,\r\n  \"NOMBRE\": \"James\",\r\n  \"APELLIDO\": \"Sunderland\",\r\n  \"EMAIL\": \"james@test.com\",\r\n  \"OBSERVACIONES\": \"\",\r\n\r\n  \"CODIGO\": \"001\",\r\n  \"IDPROVINCIAEMPLEADO\": 1,\r\n  \"FECHA_INGRESO\": \"2024-01-10\",\r\n  \"CARGO\": \"Desarrollador\",\r\n  \"DEPARTAMENTO\": \"TI\",\r\n  \"SUELDO\": 1200,\r\n  \"JORNADA\": \"Tiempo Completo\",\r\n  \"ESTADO\": \"Vigente\",\r\n  \"OBSERVACIONESEMPLEADO\": \"\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8081/api/empleados/show/001",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "api",
+            "empleados",
+            "show",
+            "001"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
