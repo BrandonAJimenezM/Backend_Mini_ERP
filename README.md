@@ -4,13 +4,32 @@ Este proyecto maneja Api Rest en Backend PHP - CodeIgniter. Para una prueba Tecn
 
 ---
 
+## Tomar en cuenta
+
+Este proyecto utilizó Xampp
+
+MySql -> Port 3307
+CodeIgniter server -> Port 8081
+
+El archivo *mini_erp* contiene el script con las inserciones de datos en cada tabla.
+
+---
+
 ## Requiremientos
 
 Se requiere tener composer para la instalación del proyecto. O descarga de dependencias necesarias
 
 ```bash
 
->composer install
+composer install
+
+```
+
+Ejecución del servidor
+
+```bash
+
+php spark serve
 
 ```
 
